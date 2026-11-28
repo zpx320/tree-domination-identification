@@ -33,3 +33,9 @@ python verify.py
 The verifier runs eight checks in a temporary copy. It checks the grammar witnesses and rule inequalities, rebuilds the quotient tables, verifies the exact propagation distances, and regenerates a distinguishing context for each of the 2,080 pairs of critical-classification states. The regenerated witness file must match the supplied file byte for byte. A successful run ends with `PASS: all eight verification commands passed.`
 
 Appendix A of the manuscript explains the role of each computation. The repository includes the [verification script](verify.py), [proof programs and certificates](proofs/), [distinguishing witnesses](proofs/context_witnesses65.json), and [SHA-256 file manifest](SHA256SUMS).
+
+## Citation
+
+zpx320. *Equality in the domination–identification bound for trees: finite generation and critical structures*. Research manuscript, 2026. [GitHub repository](https://github.com/zpx320/tree-domination-identification).
+
+When citing a computational result, please include a link to the exact commit you verified.
