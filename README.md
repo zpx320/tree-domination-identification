@@ -13,15 +13,14 @@ Here $\gamma(T)$ is the minimum size of a vertex set that meets every closed nei
 
 ## Main results
 
-The manuscript gives finite construction rules that generate every equality tree, of any order or degree, and only equality trees. For trees on at least five vertices, the explicit grammar uses **122 active labels and 1,906 productions**. The two smaller equality trees are the three-vertex path and the three-leaf star.
-
-| Manuscript | Result |
+| Result | Statement and scope |
 | --- | --- |
-| Sections 2–3 | A bounded repair argument proves finite generation. A separate relative-cost construction gives the explicit grammar. |
-| Sections 4–5 | At any support vertex (a neighbor of a leaf), the deficit from equality is the sum of the branch weights minus a correction of zero or one. Equality trees split into those with a zero-weight support and those in which every support has weight one. The latter are called *critical*. |
-| Section 6 | Rooted trees fall into exactly **65 classes** according to which rooted trees can be glued to them at the root to produce a critical tree. |
-| Section 7 | At a critical interface, shortening a four-vertex end to a two-vertex arm can change an existing support weight only at distances **3, 4, 6 and 7** from the interface root. Each distance occurs. Removing the entire end can affect supports arbitrarily far away. |
-| Section 8 | For the family built by attaching a short or long end at each vertex of a tree and subdividing selected original edges once, equality holds exactly when the subdivided edges form a matching. An equality tree in this family is critical exactly when that matching avoids the original leaves. |
+| General finite generation | A bounded repair argument gives finite acceptance and reversible generation for all equality trees; no degree or order bound is imposed. |
+| Concrete zero-deficit grammar | For trees of order at least five: 122 active labels, 1,906 productions, 89 accepting root labels. The small equality trees $P_3$ and $K_{1,3}$ are included separately. |
+| Two equality mechanisms | The support-vertex identity $\delta(T)=W_s-\varepsilon_s$ yields the disjoint classes $\mathcal Z$ (some support weight zero) and $\mathcal K$ (all support weights one). |
+| Exact critical index | Exactly 65 classes, including the rejecting class, for the Boolean observation of membership in $\mathcal K$ under arbitrary single-root gluing. |
+| Terminal propagation | At a critical exit, replacing a two-vertex arm by a four-vertex terminal, or conversely, can change old support weights at exactly the possible distances $3,4,6,7$ from the exit root. Entire-terminal deletion has unbounded influence. |
+| Arbitrary skeletons | For the specified decorated-skeleton family, $\delta(T)=\lvert D\rvert-\tau(D)$: equality holds exactly when the subdivided edges $D$ form a matching; criticality additionally requires avoiding the leaves of the original skeleton. |
 
 ## Verify the computational results
 
