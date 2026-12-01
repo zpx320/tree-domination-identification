@@ -26,7 +26,11 @@ Run `python verify.py` from the repository root with Python 3.10 or later. All c
 
 ## Versions
 
-The [first public manuscript and its source](https://github.com/zpx320/tree-domination-identification/tree/v1.0) are archived at `v1.0`. The [repository immediately before this revision](https://github.com/zpx320/tree-domination-identification/tree/before-constructive-revision) includes the subsequent README edits. To open the original version locally, run `git switch --detach v1.0`. Use `git switch main` to return.
+**29 November 2026 — first public version ([v1.0](https://github.com/zpx320/tree-domination-identification/tree/v1.0)).** The original manuscript characterized all equality trees by a finite labeled grammar. For trees of order at least five, the grammar has 122 active labels and 1,906 productions. The paper also identified exactly 65 equivalence classes for criticality under rooted-tree gluing.
+
+**1 December 2026 — constructive revision.** Building on that grammar, the revised manuscript shows how to generate every equality tree from the three-vertex path using just three unlabeled operations. Each operation attaches a pendant path of one, two or three new vertices. On an equality tree, the least radii needed to decide whether these attachments are allowed are 15, 12 and 17, respectively. The revision also describes two explicit obstructions to preserving criticality when shortening an end and adds an equality criterion for mixed leaf clusters.
+
+The [snapshot immediately before the revision](https://github.com/zpx320/tree-domination-identification/tree/before-constructive-revision) includes the later README edits to the first version. To view the original release locally, run `git switch --detach v1.0`. Return to the current version with `git switch main`.
 
 ## Citation
 
