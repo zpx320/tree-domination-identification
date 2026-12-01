@@ -24,6 +24,14 @@ def main():
         ("interfaces.py", "--check"),
         ("subdivide.py",),
         ("witnesses.py", "."),
+        ('q1_paths.py',),
+        ('q1_guards.py',),
+        ('q1_closure.py', '3'),
+        ('q1_locality.py',),
+        ('q3_geometry.py', '13'),
+        ('q3_witness.py',),
+        ('q4_leaf_skeleton.py',),
+
     ]
     env = os.environ.copy()
     env.pop("PYTHONOPTIMIZE", None)
@@ -38,7 +46,7 @@ def main():
         if (dest / "context_witnesses65.json").read_bytes() != original:
             raise RuntimeError("Regenerated critical witnesses do not match the supplied file")
         print("Additional witnesses: byte-for-byte match.", flush=True)
-    print("PASS: all eight verification commands passed.", flush=True)
+    print("PASS: all verification commands passed.", flush=True)
 
 
 if __name__ == "__main__":

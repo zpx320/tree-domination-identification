@@ -1,7 +1,6 @@
-# Equality in the domination–identification bound for trees
+# A Constructive Characterization of Trees Attaining Equality in the Domination–Identification Bound
 
-**Finite generation and critical structures**  
-Research manuscript by **zpx320** · [Read the paper (PDF)](manuscript.pdf) · [LaTeX source](manuscript.tex)
+Research manuscript by **zpx320**, 1 December 2026 · [Read the paper (PDF)](manuscript.pdf)
 
 Which trees attain equality in the domination–identification bound? For a tree $T$ on $n \ge 3$ vertices other than the four-vertex path $P_4$, Chakraborty, Foucaud, Henning and Lehtilä proved
 
@@ -15,27 +14,20 @@ Here $\gamma(T)$ is the minimum size of a vertex set that meets every closed nei
 
 | Result | Statement and scope |
 | --- | --- |
-| General finite generation | A bounded repair argument gives finite acceptance and reversible generation for all equality trees; no degree or order bound is imposed. |
-| Concrete zero-deficit grammar | For trees of order at least five: 122 active labels, 1,906 productions, 89 accepting root labels. The small equality trees $P_3$ and $K_{1,3}$ are included separately. |
-| Two equality mechanisms | The support-vertex identity $\delta(T)=W_s-\varepsilon_s$ yields the disjoint classes $\mathcal Z$ (some support weight zero) and $\mathcal K$ (all support weights one). |
-| Exact critical index | Exactly 65 classes, including the rejecting class, for the Boolean observation of membership in $\mathcal K$ under arbitrary single-root gluing. |
-| Terminal propagation | At a critical exit, replacing a two-vertex arm by a four-vertex terminal, or conversely, can change old support weights at exactly the possible distances $3,4,6,7$ from the exit root. Entire-terminal deletion has unbounded influence. |
-| Arbitrary skeletons | For the specified decorated-skeleton family, $\delta(T)=\lvert D\rvert-\tau(D)$: equality holds exactly when the subdivided edges $D$ form a matching; criticality additionally requires avoiding the leaves of the original skeleton. |
+| Constructive characterization | Starting from the three-vertex path, attaching admissible pendant paths of one, two or three vertices generates exactly the equality trees. Each length is necessary in this model. |
+| Root-preserving reduction | In every equality tree of order at least six, a removable path can avoid any prescribed vertex and leave an equality tree of order at least five. |
+| Sharp local tests | On equality trees the least radii of the ordinary rooted balls determining the three attachments are 15, 12 and 17, respectively. |
+| Critical shortening | For a critical tree with a specified support edge, two explicit local configurations determine when shortening destroys criticality. The least radius is six from the external attachment vertex. |
+| Decorated skeletons | The paper gives structural equality tests for matching subdivisions with pendant ends and for mixed leaf clusters. |
 
-## Verify the computational results
+## Verification
 
-From the repository root, run the following command with Python 3.10 or later. The checks work offline using the standard library.
+Run `python verify.py` from the repository root with Python 3.10 or later. All checks use the standard library. The verifier copies the [programs and certificates](proofs/) to a temporary directory and checks the finite grammar, rooted quotients, reductions, locality witnesses, critical obstructions and skeleton families. Appendix C.2 identifies the checks supporting the revised paper. File hashes are in [SHA256SUMS](SHA256SUMS).
 
-```sh
-python verify.py
-```
+## Versions
 
-The verifier runs eight checks in a temporary copy. It checks the grammar witnesses and rule inequalities, rebuilds the quotient tables, verifies the exact propagation distances, and regenerates a distinguishing context for each of the 2,080 pairs of critical-classification states. The regenerated witness file must match the supplied file byte for byte. A successful run ends with `PASS: all eight verification commands passed.`
-
-Appendix A of the manuscript explains the role of each computation. The repository includes the [verification script](verify.py), [proof programs and certificates](proofs/), [distinguishing witnesses](proofs/context_witnesses65.json), and [SHA-256 file manifest](SHA256SUMS).
+The [first public manuscript and its source](https://github.com/zpx320/tree-domination-identification/tree/v1.0) are archived at `v1.0`. The [repository immediately before this revision](https://github.com/zpx320/tree-domination-identification/tree/before-constructive-revision) includes the subsequent README edits. To open the original version locally, run `git switch --detach v1.0`. Use `git switch main` to return.
 
 ## Citation
 
-zpx320. *Equality in the domination–identification bound for trees: finite generation and critical structures*. Research manuscript, 2026. [GitHub repository](https://github.com/zpx320/tree-domination-identification).
-
-When citing a computational result, please include a link to the exact commit you verified.
+zpx320. *A Constructive Characterization of Trees Attaining Equality in the Domination–Identification Bound*. Research manuscript, 1 December 2026. When citing a computation, include the verified commit.
